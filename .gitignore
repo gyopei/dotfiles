@@ -1,0 +1,3 @@
+./wezterm/config/img/*.png
+nvim/.claude/settings.local.json
+nvim/dot-config/nvim/lua/plugins/ui/seiren.lua

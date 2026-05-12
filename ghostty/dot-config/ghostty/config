@@ -1,0 +1,17 @@
+# 外観設定
+theme = TokyoNight Moon
+font-family = "FiraCode Nerd Font"
+
+# タブ/タイトルバー（GTK）
+gtk-titlebar = true
+gtk-titlebar-style = tabs
+gtk-tabs-location = top
+gtk-toolbar-style = flat
+gtk-wide-tabs = false
+
+window-decoration = none
+
+# タイトルバー配色を Ghostty 側に寄せる
+window-theme = ghostty
+window-titlebar-background = #1a1b26
+window-titlebar-foreground = #c0caf5

@@ -1,0 +1,39 @@
+#
+# ~/.zshrc
+#
+
+# If not running interactively, don't do anything
+[[ $- != *i* ]] && return
+
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+
+# Auto complete settings
+# https://wiki.archlinux.jp/index.php/Zsh
+autoload -Uz compinit promptinit
+compinit
+promptinit
+zstyle ':completion::complete:*' gain-privileges 1
+
+# Locale settings
+export LANG=en_US.UTF-8
+export LC_MESSAGES=C
+
+########## plugin settings ##########
+
+# zsh-autosuggestions
+# https://wiki.archlinux.jp/index.php/Zsh
+source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+
+# starship
+eval "$(starship init zsh)"
+
+# zsh-syntax-highlighting
+# https://wiki.archlinux.jp/index.php/Zsh
+source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+
+########## custmize settings ##########
+
+# import gopath
+export PATH="$PATH:$HOME/go/bin"
